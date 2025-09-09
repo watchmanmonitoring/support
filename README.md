@@ -1,5 +1,4 @@
-Delegating access to Watchman Monitoring Support
-=======
+# Delegating access to Watchman Monitoring Support
 
 In order to ease the process of granting temporary access, we have [posted an SSH key](https://raw.githubusercontent.com/watchmanmonitoring/support/master/pubkey) as a way to allow us access to selected computers.
 
@@ -20,40 +19,22 @@ Near line 25, in the `# Authentication:` block.
  PermitRootLogin without-password
 ```
 
-
 If you have any questions, please do not hesitate to reach out to support@watchmanmonitoring.com
 
 
-##Import the key via Github (any platform)
-======
+## Import the key via Github (any platform)
 
 ```
 curl https://raw.githubusercontent.com/watchmanmonitoring/support/master/pubkey >> ~/.ssh/authorized_keys
 ```
 
-*TODO - make this command set the key to expire in a week, make it its own script*
+_TODO - make this command set the key to expire in a week, make it its own script_
 
 
-##Importing via ssh-import-id (linux distros)
-==============
+### Importing via ssh-import-id (linux distros)
 
 Watchman Monitoring has published its support public key to launchpad:
 
 ```
 ssh-import-id watchmansupport
 ```
-
-Import Script (in progress)
-
-
-
-##Restrict to the source IP address
-======
-
-If required, access can be IP restricted to allow only the following IP address:
-
-```
-173.230.133.218/32
-```
-
-
